@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/shreya-boutique/static/css/main.d31ca8b9.css",
+    "main.js": "/shreya-boutique/static/js/main.af61f8aa.js",
+    "static/js/453.825386d9.chunk.js": "/shreya-boutique/static/js/453.825386d9.chunk.js",
+    "static/media/lehenga.png": "/shreya-boutique/static/media/lehenga.c96b852f8fd0777ff8c8.png",
+    "static/media/saree.jpg": "/shreya-boutique/static/media/saree.0d4ab69c8bec7dfccc93.jpg",
+    "static/media/suits.png": "/shreya-boutique/static/media/suits.c0eb5a22609c85e7f885.png",
+    "static/media/kurti.png": "/shreya-boutique/static/media/kurti.8cca2863dc8383db0d08.png",
+    "static/media/gown.png": "/shreya-boutique/static/media/gown.c9483f06b4d065a6c011.png",
+    "index.html": "/shreya-boutique/index.html",
+    "main.d31ca8b9.css.map": "/shreya-boutique/static/css/main.d31ca8b9.css.map",
+    "main.af61f8aa.js.map": "/shreya-boutique/static/js/main.af61f8aa.js.map",
+    "453.825386d9.chunk.js.map": "/shreya-boutique/static/js/453.825386d9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d31ca8b9.css",
+    "static/js/main.af61f8aa.js"
+  ]
+}
